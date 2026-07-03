@@ -25,15 +25,6 @@ const projects = [
     desc: "Designed and published content (reels, graphics, stories) using scheduling tools for a US-based marketing group (remote). Monitored engagement, responded to online conversations, and stayed current with social trends and platform updates.",
     tools: ["Canva", "Content Scheduling", "Community Mgmt", "Reels", "Graphics"],
   },
-  {
-    title: "HR & Recruitment Support — Toyota Butuan City",
-    tag: "Recruitment Support",
-    year: "2023–2024",
-    impact: "Screening & interview coordination",
-    impactColor: "#a8341f",
-    desc: "Screened resumes and coordinated interviews, conducted initial candidate screenings, and participated in recruitment events and job fairs. Also assisted with HR tasks including payroll support and employee evaluations — strong foundation for scheduling, follow-ups, and organized record-keeping.",
-    tools: ["Resume Screening", "Interview Scheduling", "Data Entry", "Payroll", "Records"],
-  },
 ];
 
 const capabilities = [
@@ -72,8 +63,7 @@ const capabilities = [
 const timeline = [
   { year: "2025", role: "Assistant Marketing Coordinator / Administrative Staff", org: "LetzMarket — Canada (Remote)", note: "Marketing & admin support" },
   { year: "2024–2025", role: "Social Media Manager", org: "No Boundaries Marketing Group — USA (Remote)", note: "Content & engagement" },
-  { year: "2023–2024", role: "Human Resource Staff", org: "Toyota Butuan City — Philippines", note: "Recruitment & HR support" },
-  { year: "2022", role: "BS Information System", org: "Caraga State University", note: "Graduated" },
+  { year: "2026", role: "BS Information System", org: "Caraga State University", note: "Graduated" },
 ];
 
 // Focus areas — how I split my time supporting clients (honest, qualitative)
@@ -492,8 +482,7 @@ function About() {
             <div style={{ fontFamily: "'Libre Franklin', sans-serif", color: "#6f6354", lineHeight: 1.8, fontSize: "0.95rem" }} className="space-y-4 mb-10">
               <p>
                 I'm John Louie Caparoso, a detail-oriented virtual assistant based
-                in Agusan del Norte, Philippines. My experience spans marketing
-                coordination, social media management, and HR recruitment — roles
+                in Agusan del Norte, Philippines. My experience spans marketing coordination and social media management — roles
                 built on organization, clear communication, and reliable follow-through.
               </p>
               <p>
